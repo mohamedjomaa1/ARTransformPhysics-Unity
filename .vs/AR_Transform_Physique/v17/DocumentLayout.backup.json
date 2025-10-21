@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|c:\\users\\med_j\\desktop\\ar_transform_physique\\assets\\resetandlookat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|solutionrelative:assets\\resetandlookat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|c:\\users\\med_j\\desktop\\ar_transform_physique\\assets\\highlightraycast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|solutionrelative:assets\\highlightraycast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\assets\\scoringmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|solutionrelative:assets\\scoringmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\assets\\swipethrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|solutionrelative:assets\\swipethrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\assets\\pinsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|solutionrelative:assets\\pinsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\assets\\touchmanipulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|solutionrelative:assets\\touchmanipulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\assets\\artaptoplace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FB14C7-B852-32E1-64F5-455C2BCE4F6F}|Assembly-CSharp.csproj|solutionrelative:assets\\artaptoplace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ResetAndLookAt.cs",
+              "DocumentMoniker": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\ResetAndLookAt.cs",
+              "RelativeDocumentMoniker": "Assets\\ResetAndLookAt.cs",
+              "ToolTip": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\ResetAndLookAt.cs",
+              "RelativeToolTip": "Assets\\ResetAndLookAt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:27:50.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HighlightRaycast.cs",
+              "DocumentMoniker": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\HighlightRaycast.cs",
+              "RelativeDocumentMoniker": "Assets\\HighlightRaycast.cs",
+              "ToolTip": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\HighlightRaycast.cs",
+              "RelativeToolTip": "Assets\\HighlightRaycast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:27:22.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ScoringManager.cs",
+              "DocumentMoniker": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\ScoringManager.cs",
+              "RelativeDocumentMoniker": "Assets\\ScoringManager.cs",
+              "ToolTip": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\ScoringManager.cs",
+              "RelativeToolTip": "Assets\\ScoringManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:26:14.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SwipeThrow.cs",
+              "DocumentMoniker": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\SwipeThrow.cs",
+              "RelativeDocumentMoniker": "Assets\\SwipeThrow.cs",
+              "ToolTip": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\SwipeThrow.cs",
+              "RelativeToolTip": "Assets\\SwipeThrow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:25:35.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PinSetup.cs",
+              "DocumentMoniker": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\PinSetup.cs",
+              "RelativeDocumentMoniker": "Assets\\PinSetup.cs",
+              "ToolTip": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\PinSetup.cs",
+              "RelativeToolTip": "Assets\\PinSetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:24:59.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TouchManipulation.cs",
+              "DocumentMoniker": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\TouchManipulation.cs",
+              "RelativeDocumentMoniker": "Assets\\TouchManipulation.cs",
+              "ToolTip": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\TouchManipulation.cs",
+              "RelativeToolTip": "Assets\\TouchManipulation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:24:13.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ARTapToPlace.cs",
+              "DocumentMoniker": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\ARTapToPlace.cs",
+              "RelativeDocumentMoniker": "Assets\\ARTapToPlace.cs",
+              "ToolTip": "C:\\Users\\med_j\\Desktop\\AR_Transform_Physique\\Assets\\ARTapToPlace.cs",
+              "RelativeToolTip": "Assets\\ARTapToPlace.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:22:54.09Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
